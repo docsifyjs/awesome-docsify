@@ -306,6 +306,7 @@ A curated list of awesome things related to [docsify](https://docsify.js.org)
 - [💾 docsify-theme-98](https://github.com/LIGMATV/docsify-theme-98) - Bring back the old Windows Classic theme in Docsify. [Preview](https://docsify-theme-98.vercel.app/) ~ @LIGMATV.
 - [🏞️ docsify-theme-xp](https://github.com/LIGMATV/docsify-theme-xp) - Bring back the old Luna XP theme in Docsify. [Preview](https://docsify-theme-xp.vercel.app/) ~ @LIGMATV.
 - [✨ docsify-theme-vista](https://github.com/LIGMATV/docsify-theme-vista) - Bring back the old Aero theme in Docsify. [Preview](https://docsify-theme-vista.vercel.app/) ~ @LIGMATV.
+- [Overprint](https://github.com/vincentkoc/overprint/tree/9e65fba5344d78866e64c0c02e847a235d157912/themes/docsify) - A docsify 4 theme for technical reports with tabular figures, ruled headings and blue callouts.
 
 ## Enterprise Usage
 
