@@ -296,6 +296,7 @@ A curated list of awesome things related to [docsify](https://docsify.js.org)
 - [docsify-ai-chatbot](https://asyntai.com/documentation/integrations/docsify/) - Add an AI chatbot that answers reader questions from your own docs, in 80+ languages. [@asyntai](https://github.com/asyntai).
 - [docsify-plandalf](https://github.com/plandalf/docsify-plandalf) - Adds a Buy button, a checkout or a deadline timer to a page from a fenced block. Needs a Plandalf account.
 - [docsify-grades-reviews](https://github.com/smart-sites/grades-reviews-js/tree/main/packages/docsify) - Show Google reviews and reviews from other sites with a [Grades.com](https://www.grades.com) review widget, from one line of markdown.
+- [docsify-versions](https://github.com/neconeco0306/docsify-versions) - A version switcher that reads old docs straight from git tags, branches or folders. [Demo](https://neconeco0306.github.io/docsify-versions/demo/).
 
 ## Themes
 
